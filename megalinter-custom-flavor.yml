@@ -1,0 +1,25 @@
+---
+# MegaLinter Custom Flavor configuration
+# If you update it manually, run `npx mega-linter-runner --custom-flavor-setup` to propagate updates.
+label: C++ and Rust
+linters:
+  - BASH_EXEC
+  - BASH_SHELLCHECK
+  - BASH_SHFMT
+  - CPP_CLANG_FORMAT
+  - CPP_CPPCHECK
+  - CPP_CPPLINT
+  - EDITORCONFIG_EDITORCONFIG_CHECKER
+  - REPOSITORY_GITLEAKS
+  - REPOSITORY_GIT_DIFF
+  - REPOSITORY_GRYPE
+  - REPOSITORY_OSV_SCANNER
+  - REPOSITORY_SECRETLINT
+  - REPOSITORY_SEMGREP
+  - REPOSITORY_TRIVY
+  - REPOSITORY_TRUFFLEHOG
+  - RUST_CLIPPY
+  - SPELL_CODESPELL
+  - YAML_PRETTIER
+  - YAML_V8R
+  - YAML_YAMLLINT
